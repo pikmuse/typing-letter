@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Romantic Typing Letter</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Send a Romantic Letter</h1>
+    </header>
+
+    <!-- Main content (centered container) -->
+    <main class="container" role="main">
+
+      <!-- Controls: user name input and start button -->
+      <section id="controls" aria-label="Start controls">
+        <label for="user-name">Your name</label>
+        <input id="user-name" name="user-name" type="text" placeholder="Enter your name">
+        <button id="start-btn" type="button">Start</button>
+      </section>
+
+      <!-- Hidden letter container (revealed and typed by JS) -->
+      <section id="letter-container" aria-live="polite" aria-hidden="true" hidden>
+        <article id="letter">
+          <p id="letter-content">
+            <!-- Typed letter text will appear here -->
+            <span id="cursor" class="cursor" aria-hidden="true">|</span>
+          </p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Audio: background music (loop) -->
+    <audio id="bg-music" loop>
+      <source src="assets/music/romantic-bg.mp3" type="audio/mpeg">
+    </audio>
+
+    
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
